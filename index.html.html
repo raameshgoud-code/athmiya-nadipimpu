@@ -1,0 +1,934 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Athmiya Nadipimpu | Communion with God</title>
+  <meta name="description" content="Welcome to Athmiya Nadipimpu — Communion with God. Preaching Christ crucified, loving people, and building faith through worship, Scripture, and fellowship." />
+  <meta property="og:title" content="Athmiya Nadipimpu | Communion with God" />
+  <meta property="og:description" content="Join Athmiya Nadipimpu for Christ-centered worship, Telugu & English sermons, prayer, and community." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts: Playfair Display (Serif headings) + Inter (Clean sans-serif body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              950: '#070E24',
+              900: '#0B1638',
+              800: '#14224A',
+              700: '#1D3066',
+              600: '#2A438A'
+            },
+            gold: {
+              300: '#F7E09E',
+              400: '#F3D179',
+              500: '#D4AF37',
+              600: '#B59224',
+              700: '#8F7118'
+            },
+            cream: {
+              50: '#FDFCF9',
+              100: '#FAF8F3',
+              200: '#F3EFE6',
+              300: '#E8E0CF'
+            }
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Schema Markup for Church / Religious Organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Church",
+    "name": "Athmiya Nadipimpu",
+    "slogan": "Communion with God",
+    "sameAs": [
+      "https://youtube.com/@athmiyanadipimpu-bq4bl?si=V9wfzCYT4oeH8Th9"
+    ]
+  }
+  </script>
+
+  <style>
+    body {
+      background-color: #FAF8F3;
+      color: #1F2430;
+      font-family: 'Inter', sans-serif;
+    }
+    h1, h2, h3, h4, .font-serif {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #F3D179 0%, #D4AF37 60%, #B59224 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .glass-nav {
+      background: rgba(11, 22, 56, 0.95);
+      backdrop-filter: blur(10px);
+    }
+    .hero-overlay {
+      background: linear-gradient(
+        105deg,
+        rgba(7, 14, 36, 0.92) 0%,
+        rgba(11, 22, 56, 0.78) 52%,
+        rgba(11, 22, 56, 0.45) 100%
+      );
+    }
+    /* Smooth focus rings for accessibility */
+    a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
+      outline: 2px solid #D4AF37;
+      outline-offset: 2px;
+    }
+    /* Accordion transition */
+    .accordion-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease;
+    }
+    .accordion-item.open .accordion-content {
+      max-height: 400px;
+    }
+    .accordion-item.open .accordion-icon {
+      transform: rotate(180deg);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-gold-400 selection:text-navy-900">
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 max-w-sm w-full px-4 pointer-events-none" aria-live="polite"></div>
+
+  <!-- ========================================================= -->
+  <!-- 1. STICKY NAVIGATION BAR                                  -->
+  <!-- ========================================================= -->
+  <header class="sticky top-0 z-40 glass-nav border-b border-gold-500/25 shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo + Name -->
+        <a href="#home" class="flex items-center gap-3 group shrink-0">
+          <div class="w-12 h-12 rounded-full bg-white p-0.5 ring-2 ring-gold-400 shadow-md overflow-hidden shrink-0">
+            <img
+              src="logo.png"
+              alt="Athmiya Nadipimpu Church Logo"
+              class="w-full h-full object-contain rounded-full"
+              onerror="this.src='https://placehold.co/96x96/0B1638/D4AF37?text=AN'"
+            />
+          </div>
+          <div class="leading-tight">
+            <span class="block font-serif text-lg sm:text-xl font-bold text-white tracking-wide group-hover:text-gold-300 transition">
+              Athmiya Nadipimpu
+            </span>
+            <span class="block text-[11px] uppercase tracking-[0.2em] text-gold-400 font-medium">
+              Communion with God
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav aria-label="Primary Navigation" class="hidden xl:flex items-center gap-6 text-sm font-medium text-cream-100">
+          <a href="#home" class="hover:text-gold-300 transition py-1">Home</a>
+          <a href="#about" class="hover:text-gold-300 transition py-1">About</a>
+          <a href="#visit" class="hover:text-gold-300 transition py-1">Visit</a>
+          <a href="#sermons" class="hover:text-gold-300 transition py-1">Sermons</a>
+          <a href="#ministries" class="hover:text-gold-300 transition py-1">Ministries</a>
+          <a href="#events" class="hover:text-gold-300 transition py-1">Events</a>
+          <a href="#devotionals" class="hover:text-gold-300 transition py-1">Devotionals</a>
+          <a href="#connect" class="hover:text-gold-300 transition py-1">Connect</a>
+        </nav>
+
+        <!-- Desktop Action CTAs -->
+        <div class="hidden md:flex items-center gap-3 shrink-0">
+          <a href="#visit" class="px-4 py-2 rounded-full text-sm font-semibold text-gold-300 border border-gold-400/70 hover:bg-gold-400/15 transition">
+            Plan Your Visit
+          </a>
+          <a href="#give" class="px-5 py-2 rounded-full text-sm font-semibold bg-gradient-to-r from-gold-400 to-gold-600 text-navy-950 shadow-md hover:brightness-110 transition">
+            Give
+          </a>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobile-menu-btn" aria-label="Open navigation menu" aria-expanded="false" class="xl:hidden p-2.5 rounded-lg text-cream-100 hover:bg-navy-800 transition">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden xl:hidden bg-navy-950 border-t border-gold-500/20 px-4 pt-3 pb-6 space-y-2">
+      <a href="#home" class="mobile-link block px-4 py-2.5 rounded-lg text-cream-100 hover:bg-navy-800">Home</a>
+      <a href="#about" class="mobile-link block px-4 py-2.5 rounded-lg text-cream-100 hover:bg-navy-800">About Us</a>
+      <a href="#visit" class="mobile-link block px-4 py-2.5 rounded-lg text-cream-100 hover:bg-navy-800">Visit / New Here</a>
+      <a href="#sermons" class="mobile-link block px-4 py-2.5 rounded-lg text-cream-100 hover:bg-navy-800">Sermons & YouTube</a>
+      <a href="#ministries" class="mobile-link block px-4 py-2.5 rounded-lg text-cream-100 hover:bg-navy-800">Ministries</a>
+      <a href="#events" class="mobile-link block px-4 py-2.5 rounded-lg text-cream-100 hover:bg-navy-800">Events</a>
+      <a href="#devotionals" class="mobile-link block px-4 py-2.5 rounded-lg text-cream-100 hover:bg-navy-800">Devotionals</a>
+      <a href="#connect" class="mobile-link block px-4 py-2.5 rounded-lg text-cream-100 hover:bg-navy-800">Connect & Prayer</a>
+      <div class="pt-3 flex gap-3">
+        <a href="#visit" class="mobile-link flex-1 text-center px-4 py-2.5 rounded-full text-sm font-semibold text-gold-300 border border-gold-400">Plan Your Visit</a>
+        <a href="#give" class="mobile-link flex-1 text-center px-4 py-2.5 rounded-full text-sm font-semibold bg-gold-500 text-navy-950">Give</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========================================================= -->
+    <!-- 2. HOME / HERO SECTION                                    -->
+    <!-- ========================================================= -->
+    <section id="home" class="relative min-h-[600px] lg:min-h-[680px] flex items-center overflow-hidden bg-navy-900">
+      <!-- Background Artwork -->
+      <img
+        src="jesus.jpg"
+        alt="Jesus lovingly comforting a mother and child by calm waters"
+        class="absolute inset-0 w-full h-full object-cover object-center"
+        onerror="this.src='https://placehold.co/1600x900/0B1638/D4AF37?text=Athmiya+Nadipimpu'"
+      />
+      <div class="absolute inset-0 hero-overlay"></div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28 w-full">
+        <div class="max-w-2xl">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gold-500/15 border border-gold-400/40 text-gold-300 text-xs sm:text-sm font-medium mb-6">
+            <span class="w-2 h-2 rounded-full bg-gold-400 animate-pulse"></span>
+            Welcome Home &bull; We Preach Christ Crucified
+          </div>
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight mb-5">
+            Welcome to <span class="gold-gradient-text">Athmiya Nadipimpu</span>
+          </h1>
+          <p class="text-lg sm:text-xl text-cream-200 leading-relaxed mb-8 font-light">
+            Communion with God &mdash; Preaching Christ Crucified, Loving People, Building Faith. Whether you are curious about Jesus, seeking prayer, or looking for a church family, there is a place for you here.
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <a href="#visit" class="px-7 py-3.5 rounded-full bg-gradient-to-r from-gold-400 to-gold-600 text-navy-950 font-semibold shadow-xl hover:brightness-110 transition text-sm sm:text-base">
+              Plan Your Visit
+            </a>
+            <a href="https://youtube.com/@athmiyanadipimpu-bq4bl?si=V9wfzCYT4oeH8Th9" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-navy-800/80 border border-cream-200/40 text-white font-semibold hover:bg-navy-700 hover:border-gold-400 transition text-sm sm:text-base">
+              <svg class="w-5 h-5 text-red-400" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+              Watch Sermons
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rotating Daily Verse / Scripture Banner -->
+    <section aria-label="Daily Scripture" class="bg-navy-900 border-y border-gold-500/30 py-6 px-4">
+      <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
+        <div class="flex items-start gap-4">
+          <div class="hidden sm:flex w-10 h-10 rounded-full bg-gold-500/15 border border-gold-400/40 items-center justify-center text-gold-400 shrink-0 mt-1">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+          </div>
+          <div>
+            <p class="text-[11px] uppercase tracking-[0.2em] text-gold-400 font-semibold mb-1">Daily Scripture &bull; నేటి వాక్యము</p>
+            <p id="verse-en" class="font-serif text-lg sm:text-xl text-white italic">"The Lord is my shepherd; I shall not want."</p>
+            <p id="verse-te" class="text-sm text-cream-200/90 mt-1">"యెహోవా నా కాపరి నాకు లేమి కలుగదు."</p>
+            <p id="verse-ref" class="text-xs text-gold-300 font-semibold mt-1">— Psalm 23:1 (కీర్తనలు 23:1)</p>
+          </div>
+        </div>
+        <button id="next-verse-btn" class="shrink-0 px-4 py-2 rounded-full border border-gold-400/50 text-gold-300 text-xs sm:text-sm font-medium hover:bg-gold-400/15 transition">
+          Next Verse &rarr;
+        </button>
+      </div>
+    </section>
+
+    <!-- Quick Info Strip -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-0 py-10">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-2xl p-6 shadow-sm border border-cream-300 flex items-start gap-4 hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <div>
+            <h2 class="font-serif text-lg font-bold text-navy-900">Service Times</h2>
+            <p class="text-sm text-slate-600 mt-1">Sundays: 9:30 AM &amp; 11:00 AM<br/><span class="text-xs text-slate-500">Friday Prayer Meeting: 7:00 PM (Sample schedule)</span></p>
+          </div>
+        </div>
+
+        <a href="https://youtube.com/@athmiyanadipimpu-bq4bl?si=V9wfzCYT4oeH8Th9" target="_blank" rel="noopener noreferrer" class="bg-white rounded-2xl p-6 shadow-sm border border-cream-300 flex items-start gap-4 hover:shadow-md hover:border-gold-400 transition group">
+          <div class="w-12 h-12 rounded-xl bg-navy-900 text-red-400 flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          </div>
+          <div>
+            <h2 class="font-serif text-lg font-bold text-navy-900 group-hover:text-navy-700">Online Streaming</h2>
+            <p class="text-sm text-slate-600 mt-1">Watch Telugu &amp; English messages anytime on <span class="text-navy-900 font-semibold underline decoration-gold-500">YouTube</span>.</p>
+          </div>
+        </a>
+
+        <a href="#connect" class="bg-white rounded-2xl p-6 shadow-sm border border-cream-300 flex items-start gap-4 hover:shadow-md hover:border-gold-400 transition">
+          <div class="w-12 h-12 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+          </div>
+          <div>
+            <h2 class="font-serif text-lg font-bold text-navy-900">Need Prayer?</h2>
+            <p class="text-sm text-slate-600 mt-1">Share your prayer request confidentially. Our ministry team stands with you in prayer.</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Mission Statement & Featured Sermon -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="bg-navy-900 rounded-3xl overflow-hidden shadow-2xl grid lg:grid-cols-2 items-stretch">
+        <div class="relative min-h-[320px] lg:min-h-full">
+          <img
+            src="preaching.jpg"
+            alt="Preaching Christ crucified at the pulpit during Athmiya Nadipimpu ministry meeting"
+            class="absolute inset-0 w-full h-full object-cover object-top"
+            onerror="this.src='https://placehold.co/800x600/14224A/D4AF37?text=We+Preach+Christ+Crucified'"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent"></div>
+          <span class="absolute bottom-4 left-4 px-3 py-1 rounded-full bg-gold-500 text-navy-950 text-xs font-bold uppercase tracking-wider">Featured Message</span>
+        </div>
+        <div class="p-8 sm:p-12 flex flex-col justify-center">
+          <p class="text-xs uppercase tracking-[0.22em] text-gold-400 font-semibold mb-3">Our Heart &amp; Gospel Message</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white leading-snug mb-4">
+            “We Preach Christ Crucified”
+          </h2>
+          <p class="text-cream-200/90 leading-relaxed mb-6">
+            God so loved the world that He gave His only Son, Jesus Christ, to restore our communion with Him. At Athmiya Nadipimpu, every sermon, song, and prayer points back to the transforming grace of the cross, the hope of the resurrection, and a living walk with God.
+          </p>
+          <div class="flex flex-wrap gap-3">
+            <a href="https://youtube.com/@athmiyanadipimpu-bq4bl?si=V9wfzCYT4oeH8Th9" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-gold-500 text-navy-950 font-semibold hover:bg-gold-400 transition text-sm">
+              Watch on YouTube &rarr;
+            </a>
+            <a href="#about" class="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-cream-200/40 text-white font-semibold hover:border-gold-400 transition text-sm">
+              Read Our Beliefs
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 3. ABOUT SECTION (Story, Beliefs, Leadership)             -->
+    <!-- ========================================================= -->
+    <section id="about" class="py-20 bg-cream-200/60 border-y border-cream-300">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+          <p class="text-xs uppercase tracking-[0.22em] text-gold-700 font-semibold mb-2">About Athmiya Nadipimpu</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 mb-4">Called to Deeper Communion with God</h2>
+          <p class="text-slate-600 leading-relaxed">
+            <em>Athmiya Nadipimpu</em> means spiritual guidance and leading. Our desire is to see individuals, families, and nations encounter Jesus Christ personally through the Word of God and fervent prayer.
+          </p>
+        </div>
+
+        <!-- Mission / Vision / Values -->
+        <div class="grid md:grid-cols-3 gap-6 mb-16">
+          <div class="bg-white rounded-2xl p-7 shadow-sm border border-cream-300">
+            <h3 class="font-serif text-xl font-bold text-navy-900 mb-2">Our Mission</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">To proclaim the Gospel of Jesus Christ clearly, nurture believers in Scripture and prayer, and bring comfort and hope to every hurting heart.</p>
+          </div>
+          <div class="bg-white rounded-2xl p-7 shadow-sm border border-cream-300">
+            <h3 class="font-serif text-xl font-bold text-navy-900 mb-2">Our Vision</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">To build a vibrant, Christ-centered community walking daily in communion with God and sharing His love across Telugu and global communities.</p>
+          </div>
+          <div class="bg-white rounded-2xl p-7 shadow-sm border border-cream-300">
+            <h3 class="font-serif text-xl font-bold text-navy-900 mb-2">Core Beliefs</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">We believe in the inspired Word of God, the Triune God, salvation by grace through faith in Jesus Christ crucified and risen, and the active guidance of the Holy Spirit.</p>
+          </div>
+        </div>
+
+        <!-- Leadership Highlight -->
+        <div class="bg-white rounded-3xl p-8 sm:p-10 shadow-md border border-cream-300 grid md:grid-cols-12 gap-8 items-center">
+          <div class="md:col-span-4 flex justify-center">
+            <div class="relative w-56 h-56 sm:w-64 sm:h-64 rounded-full p-1.5 bg-gradient-to-br from-gold-400 via-gold-500 to-navy-900 shadow-xl">
+              <div class="w-full h-full rounded-full overflow-hidden bg-cream-100">
+                <img
+                  src="pastor.jpg"
+                  alt="Pastor and speaker of Athmiya Nadipimpu holding a microphone"
+                  class="w-full h-full object-cover object-top"
+                  onerror="this.src='https://placehold.co/400x400/0B1638/D4AF37?text=Pastor'"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="md:col-span-8 text-center md:text-left">
+            <p class="text-xs uppercase tracking-[0.2em] text-gold-700 font-semibold mb-2">Ministry Leadership</p>
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-navy-900 mb-3">Serving the Body of Christ</h3>
+            <p class="text-slate-600 leading-relaxed mb-5">
+              With a burden for souls and a passion for clear biblical teaching, the leadership team of Athmiya Nadipimpu faithfully preaches the cross of Christ, prays for families, and encourages believers to walk closely with the Lord each day.
+            </p>
+            <div class="flex flex-wrap justify-center md:justify-start gap-3">
+              <a href="#connect" class="px-5 py-2.5 rounded-full bg-navy-900 text-gold-300 text-sm font-semibold hover:bg-navy-800 transition">Connect with Leadership</a>
+              <a href="https://youtube.com/@athmiyanadipimpu-bq4bl?si=V9wfzCYT4oeH8Th9" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full border border-navy-900/20 text-navy-900 text-sm font-semibold hover:border-gold-500 transition">Watch Messages</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 4. SERMONS / MEDIA & YOUTUBE INTEGRATION                  -->
+    <!-- ========================================================= -->
+    <section id="sermons" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+        <div>
+          <p class="text-xs uppercase tracking-[0.22em] text-gold-700 font-semibold mb-2">Sermons &amp; Media</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900">Watch &amp; Listen Online</h2>
+          <p class="text-slate-600 mt-2 max-w-xl">Explore biblical teaching, prayer sessions, and Telugu &amp; English messages from our YouTube channel.</p>
+        </div>
+        <a href="https://youtube.com/@athmiyanadipimpu-bq4bl?si=V9wfzCYT4oeH8Th9" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-red-600 text-white font-semibold shadow-md hover:bg-red-700 transition self-start lg:self-auto text-sm">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          Subscribe on YouTube
+        </a>
+      </div>
+
+      <!-- Search + Filter Pills -->
+      <div class="flex flex-col md:flex-row gap-4 justify-between items-stretch md:items-center mb-8">
+        <div class="flex flex-wrap gap-2" id="sermon-filters">
+          <button data-filter="all" class="filter-pill active px-4 py-2 rounded-full text-sm font-semibold bg-navy-900 text-gold-300 transition">All</button>
+          <button data-filter="Sunday Messages" class="filter-pill px-4 py-2 rounded-full text-sm font-medium bg-white border border-cream-300 text-slate-700 hover:border-gold-500 transition">Sunday Messages</button>
+          <button data-filter="Bible Study" class="filter-pill px-4 py-2 rounded-full text-sm font-medium bg-white border border-cream-300 text-slate-700 hover:border-gold-500 transition">Bible Study</button>
+          <button data-filter="Prayer & Worship" class="filter-pill px-4 py-2 rounded-full text-sm font-medium bg-white border border-cream-300 text-slate-700 hover:border-gold-500 transition">Prayer &amp; Worship</button>
+          <button data-filter="Telugu Devotionals" class="filter-pill px-4 py-2 rounded-full text-sm font-medium bg-white border border-cream-300 text-slate-700 hover:border-gold-500 transition">Telugu Devotionals</button>
+        </div>
+        <div class="relative w-full md:w-72">
+          <input id="sermon-search" type="search" placeholder="Search sermons..." aria-label="Search sermons" class="w-full pl-10 pr-4 py-2.5 rounded-full bg-white border border-cream-300 text-sm focus:border-gold-500" />
+          <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 1010.5 18a7.5 7.5 0 006.15-3.35z"/></svg>
+        </div>
+      </div>
+
+      <!-- Sermon Cards Grid (Rendered via JS) -->
+      <div id="sermons-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 5. VISIT / NEW HERE SECTION                               -->
+    <!-- ========================================================= -->
+    <section id="visit" class="py-20 bg-navy-900 text-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-start">
+        <div>
+          <p class="text-xs uppercase tracking-[0.22em] text-gold-400 font-semibold mb-2">New Here?</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold mb-4">We’d Love to Welcome You</h2>
+          <p class="text-cream-200/90 leading-relaxed mb-8">
+            Visiting a church for the first time can feel unfamiliar. Come as you are — you’ll be greeted with genuine warmth, Christ-centered worship, and clear teaching from Scripture.
+          </p>
+
+          <!-- FAQ Accordion -->
+          <div class="space-y-3" id="faq-accordion">
+            <div class="accordion-item bg-navy-800 rounded-xl border border-gold-500/20 overflow-hidden">
+              <button class="accordion-trigger w-full flex items-center justify-between p-5 text-left font-semibold text-white">
+                <span>What should I wear?</span>
+                <svg class="accordion-icon w-5 h-5 text-gold-400 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+              </button>
+              <div class="accordion-content px-5 text-sm text-cream-200/90">
+                <p class="pb-5">Come in whatever makes you feel comfortable — whether traditional Indian attire or casual everyday clothing. You are welcome just as you are.</p>
+              </div>
+            </div>
+
+            <div class="accordion-item bg-navy-800 rounded-xl border border-gold-500/20 overflow-hidden">
+              <button class="accordion-trigger w-full flex items-center justify-between p-5 text-left font-semibold text-white">
+                <span>What about children and youth?</span>
+                <svg class="accordion-icon w-5 h-5 text-gold-400 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+              </button>
+              <div class="accordion-content px-5 text-sm text-cream-200/90">
+                <p class="pb-5">Families are a blessing! Children and youth are lovingly welcomed into age-appropriate Bible stories, songs, and fellowship.</p>
+              </div>
+            </div>
+
+            <div class="accordion-item bg-navy-800 rounded-xl border border-gold-500/20 overflow-hidden">
+              <button class="accordion-trigger w-full flex items-center justify-between p-5 text-left font-semibold text-white">
+                <span>Can I join online first?</span>
+                <svg class="accordion-icon w-5 h-5 text-gold-400 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+              </button>
+              <div class="accordion-content px-5 text-sm text-cream-200/90">
+                <p class="pb-5">Absolutely! Subscribe to our Athmiya Nadipimpu YouTube channel to watch messages and get to know the heart of our ministry anytime.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Let Us Know You're Coming Form -->
+        <div class="bg-white text-slate-800 rounded-3xl p-8 shadow-2xl">
+          <h3 class="font-serif text-2xl font-bold text-navy-900 mb-2">Let Us Know You’re Coming</h3>
+          <p class="text-sm text-slate-600 mb-6">Plan your visit and we’ll be ready to welcome you and pray with you.</p>
+          <form id="visit-form" class="space-y-4">
+            <div>
+              <label for="visit-name" class="block text-sm font-medium text-slate-700 mb-1">Full Name *</label>
+              <input id="visit-name" type="text" required class="w-full px-4 py-2.5 rounded-xl border border-cream-300 text-sm focus:border-gold-500" placeholder="Your name" />
+            </div>
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="visit-email" class="block text-sm font-medium text-slate-700 mb-1">Email *</label>
+                <input id="visit-email" type="email" required class="w-full px-4 py-2.5 rounded-xl border border-cream-300 text-sm focus:border-gold-500" placeholder="you@example.com" />
+              </div>
+              <div>
+                <label for="visit-phone" class="block text-sm font-medium text-slate-700 mb-1">Phone (Optional)</label>
+                <input id="visit-phone" type="tel" class="w-full px-4 py-2.5 rounded-xl border border-cream-300 text-sm focus:border-gold-500" placeholder="+91 98765 43210" />
+              </div>
+            </div>
+            <div>
+              <label for="visit-service" class="block text-sm font-medium text-slate-700 mb-1">Preferred Service</label>
+              <select id="visit-service" class="w-full px-4 py-2.5 rounded-xl border border-cream-300 text-sm bg-white focus:border-gold-500">
+                <option>Sunday Morning — 9:30 AM</option>
+                <option>Sunday Morning — 11:00 AM</option>
+                <option>Friday Prayer Meeting — 7:00 PM</option>
+                <option>Joining Online via YouTube</option>
+              </select>
+            </div>
+            <button type="submit" class="w-full py-3 rounded-full bg-gradient-to-r from-gold-400 to-gold-600 text-navy-950 font-semibold hover:brightness-110 transition shadow-md">
+              Plan My Visit
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 6. MINISTRIES SECTION                                     -->
+    <!-- ========================================================= -->
+    <section id="ministries" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <p class="text-xs uppercase tracking-[0.22em] text-gold-700 font-semibold mb-2">Get Involved</p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900">Ministries for Every Generation</h2>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="bg-white rounded-2xl p-7 border border-cream-300 shadow-sm hover:shadow-md transition">
+          <h3 class="font-serif text-xl font-bold text-navy-900 mb-2">Kids Ministry</h3>
+          <p class="text-sm text-slate-600 leading-relaxed mb-4">Helping children know the love of Jesus through joyful songs, Bible stories, and caring mentors.</p>
+          <a href="#connect" class="text-sm font-semibold text-gold-700 hover:text-navy-900">Join / Learn More &rarr;</a>
+        </div>
+        <div class="bg-white rounded-2xl p-7 border border-cream-300 shadow-sm hover:shadow-md transition">
+          <h3 class="font-serif text-xl font-bold text-navy-900 mb-2">Youth Fellowship</h3>
+          <p class="text-sm text-slate-600 leading-relaxed mb-4">Equipping young people to stand firm in faith, discover their purpose, and walk in purity and courage.</p>
+          <a href="#connect" class="text-sm font-semibold text-gold-700 hover:text-navy-900">Join / Learn More &rarr;</a>
+        </div>
+        <div class="bg-white rounded-2xl p-7 border border-cream-300 shadow-sm hover:shadow-md transition">
+          <h3 class="font-serif text-xl font-bold text-navy-900 mb-2">Adults &amp; Families</h3>
+          <p class="text-sm text-slate-600 leading-relaxed mb-4">Building Christ-centered homes through small groups, marriage encouragement, and practical Bible study.</p>
+          <a href="#connect" class="text-sm font-semibold text-gold-700 hover:text-navy-900">Join / Learn More &rarr;</a>
+        </div>
+        <div class="bg-white rounded-2xl p-7 border border-cream-300 shadow-sm hover:shadow-md transition">
+          <h3 class="font-serif text-xl font-bold text-navy-900 mb-2">Prayer &amp; Intercession</h3>
+          <p class="text-sm text-slate-600 leading-relaxed mb-4">Standing in the gap for families, churches, and nations through faithful weekly and fasting prayer.</p>
+          <a href="#connect" class="text-sm font-semibold text-gold-700 hover:text-navy-900">Join / Learn More &rarr;</a>
+        </div>
+        <div class="bg-white rounded-2xl p-7 border border-cream-300 shadow-sm hover:shadow-md transition">
+          <h3 class="font-serif text-xl font-bold text-navy-900 mb-2">Outreach &amp; Missions</h3>
+          <p class="text-sm text-slate-600 leading-relaxed mb-4">Carrying the compassion of Christ and the Gospel message to neighboring villages and communities in need.</p>
+          <a href="#connect" class="text-sm font-semibold text-gold-700 hover:text-navy-900">Join / Learn More &rarr;</a>
+        </div>
+        <div class="bg-navy-900 text-white rounded-2xl p-7 shadow-md flex flex-col justify-between">
+          <div>
+            <h3 class="font-serif text-xl font-bold text-gold-300 mb-2">Serve With Us</h3>
+            <p class="text-sm text-cream-200/90 leading-relaxed mb-4">Have a heart for worship, media, hospitality, or community service? We’d love to serve alongside you.</p>
+          </div>
+          <a href="#connect" class="inline-block text-center px-5 py-2.5 rounded-full bg-gold-500 text-navy-950 font-semibold text-sm hover:bg-gold-400 transition">Volunteer Today</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 7. EVENTS SECTION                                         -->
+    <!-- ========================================================= -->
+    <section id="events" class="py-20 bg-cream-200/60 border-y border-cream-300">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <p class="text-xs uppercase tracking-[0.22em] text-gold-700 font-semibold mb-2">Upcoming Gatherings</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900">Events &amp; Fellowship</h2>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <article class="bg-white rounded-2xl p-6 shadow-sm border border-cream-300 flex flex-col justify-between">
+            <div>
+              <div class="inline-block px-3 py-1 rounded-full bg-navy-900 text-gold-300 text-xs font-semibold mb-4">Every Sunday</div>
+              <h3 class="font-serif text-xl font-bold text-navy-900 mb-2">Sunday Worship Service</h3>
+              <p class="text-sm text-slate-600 mb-4">Join us for heartfelt praise, prayer, and preaching from the Word of God.</p>
+            </div>
+            <button onclick="openRsvpModal('Sunday Worship Service')" class="w-full py-2.5 rounded-full border border-navy-900 text-navy-900 font-semibold text-sm hover:bg-navy-900 hover:text-gold-300 transition">RSVP Now</button>
+          </article>
+
+          <article class="bg-white rounded-2xl p-6 shadow-sm border border-cream-300 flex flex-col justify-between">
+            <div>
+              <div class="inline-block px-3 py-1 rounded-full bg-navy-900 text-gold-300 text-xs font-semibold mb-4">Every Friday &bull; 7:00 PM</div>
+              <h3 class="font-serif text-xl font-bold text-navy-900 mb-2">Evening Prayer Meeting</h3>
+              <p class="text-sm text-slate-600 mb-4">A quiet, powerful evening dedicated to communion with God, intercession, and encouragement.</p>
+            </div>
+            <button onclick="openRsvpModal('Evening Prayer Meeting')" class="w-full py-2.5 rounded-full border border-navy-900 text-navy-900 font-semibold text-sm hover:bg-navy-900 hover:text-gold-300 transition">RSVP Now</button>
+          </article>
+
+          <article class="bg-white rounded-2xl p-6 shadow-sm border border-cream-300 flex flex-col justify-between">
+            <div>
+              <div class="inline-block px-3 py-1 rounded-full bg-gold-500/20 text-navy-900 text-xs font-semibold mb-4">Monthly Special</div>
+              <h3 class="font-serif text-xl font-bold text-navy-900 mb-2">Gospel Outreach &amp; Revival Night</h3>
+              <p class="text-sm text-slate-600 mb-4">An open invitation to hear the life-changing message of Christ crucified and experience prayer.</p>
+            </div>
+            <button onclick="openRsvpModal('Gospel Outreach & Revival Night')" class="w-full py-2.5 rounded-full border border-navy-900 text-navy-900 font-semibold text-sm hover:bg-navy-900 hover:text-gold-300 transition">RSVP Now</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 8. GIVE / STEWARDSHIP SECTION                             -->
+    <!-- ========================================================= -->
+    <section id="give" class="py-20 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <p class="text-xs uppercase tracking-[0.22em] text-gold-700 font-semibold mb-2">Generosity &amp; Stewardship</p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 mb-3">Partner With the Gospel</h2>
+        <p class="text-slate-600 text-sm sm:text-base">
+          Your faithful prayers and generous giving help support worship, outreach, and sharing the love of Jesus. <em>“God loves a cheerful giver.” — 2 Corinthians 9:7</em>
+        </p>
+      </div>
+
+      <div class="bg-white rounded-3xl shadow-lg border border-cream-300 overflow-hidden">
+        <!-- Giving Tabs -->
+        <div class="flex border-b border-cream-300 bg-cream-100">
+          <button data-give-tab="upi" class="give-tab flex-1 py-4 text-sm font-semibold bg-navy-900 text-gold-300 transition">UPI / QR</button>
+          <button data-give-tab="bank" class="give-tab flex-1 py-4 text-sm font-semibold text-slate-700 hover:bg-cream-200 transition">Bank Transfer</button>
+          <button data-give-tab="mail" class="give-tab flex-1 py-4 text-sm font-semibold text-slate-700 hover:bg-cream-200 transition">In Person / Mail</button>
+        </div>
+        <div class="p-8 text-center">
+          <div id="give-upi" class="give-panel space-y-3">
+            <h3 class="font-serif text-xl font-bold text-navy-900">Give via UPI (India)</h3>
+            <p class="text-sm text-slate-600">Replace the placeholder below with your official ministry UPI ID before publishing.</p>
+            <div class="inline-flex items-center gap-3 px-5 py-3 rounded-xl bg-cream-100 border border-cream-300 text-navy-900 font-mono text-sm">
+              <span id="upi-id">athmiyanadipimpu@upi</span>
+              <button onclick="copyText('athmiyanadipimpu@upi')" class="text-xs font-sans font-semibold text-gold-700 hover:text-navy-900 underline">Copy</button>
+            </div>
+          </div>
+          <div id="give-bank" class="give-panel hidden space-y-2 text-sm text-slate-700">
+            <h3 class="font-serif text-xl font-bold text-navy-900 mb-3">Direct Bank Transfer</h3>
+            <p><strong>Account Name:</strong> Athmiya Nadipimpu Ministry</p>
+            <p><strong>Account Number:</strong> XXXX-XXXX-XXXX (Update with official details)</p>
+            <p><strong>IFSC Code:</strong> XXXXX000000</p>
+          </div>
+          <div id="give-mail" class="give-panel hidden space-y-2 text-sm text-slate-700">
+            <h3 class="font-serif text-xl font-bold text-navy-900 mb-3">In Person or By Mail</h3>
+            <p>Offerings may be given during our Sunday Worship services or by contacting our leadership team directly for mailing details.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 9. DEVOTIONALS & CONNECT / PRAYER REQUEST                 -->
+    <!-- ========================================================= -->
+    <section id="devotionals" class="py-20 bg-cream-200/60 border-t border-cream-300">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <p class="text-xs uppercase tracking-[0.22em] text-gold-700 font-semibold mb-2">Blog &amp; Devotionals</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900">Encouragement for Your Daily Walk</h2>
+        </div>
+        <div class="grid md:grid-cols-3 gap-6">
+          <article class="bg-white rounded-2xl p-6 shadow-sm border border-cream-300">
+            <span class="text-xs font-semibold text-gold-700 uppercase tracking-wider">Grace &bull; కృప</span>
+            <h3 class="font-serif text-xl font-bold text-navy-900 mt-2 mb-2">Walking in Quiet Communion with God</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">In a noisy world, God invites us to slow down, open His Word, and rest in His unfailing peace.</p>
+          </article>
+          <article class="bg-white rounded-2xl p-6 shadow-sm border border-cream-300">
+            <span class="text-xs font-semibold text-gold-700 uppercase tracking-wider">Prayer &bull; ప్రార్థన</span>
+            <h3 class="font-serif text-xl font-bold text-navy-900 mt-2 mb-2">Casting Every Burden on Jesus</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">When the path feels heavy, 1 Peter 5:7 reminds us to place every anxiety in His loving hands.</p>
+          </article>
+          <article class="bg-white rounded-2xl p-6 shadow-sm border border-cream-300">
+            <span class="text-xs font-semibold text-gold-700 uppercase tracking-wider">Hope &bull; నిరీక్షణ</span>
+            <h3 class="font-serif text-xl font-bold text-navy-900 mt-2 mb-2">The Strength of the Cross</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">At the cross of Christ, forgiveness is complete, shame is removed, and a brand-new life begins.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="connect" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-10">
+        <!-- Prayer Request Form -->
+        <div class="bg-white rounded-3xl p-8 shadow-md border border-cream-300">
+          <p class="text-xs uppercase tracking-[0.2em] text-gold-700 font-semibold mb-1">We Stand With You</p>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-navy-900 mb-3">Submit a Prayer Request</h2>
+          <p class="text-sm text-slate-600 mb-6">Share your burden or praise report confidentially. Our team faithfully prays over every request.</p>
+          <form id="prayer-form" class="space-y-4">
+            <input type="text" required placeholder="Your Name" class="w-full px-4 py-2.5 rounded-xl border border-cream-300 text-sm focus:border-gold-500" />
+            <input type="email" placeholder="Email (optional, if you'd like a reply)" class="w-full px-4 py-2.5 rounded-xl border border-cream-300 text-sm focus:border-gold-500" />
+            <textarea rows="4" required placeholder="How can we pray for you today?" class="w-full px-4 py-2.5 rounded-xl border border-cream-300 text-sm focus:border-gold-500"></textarea>
+            <button type="submit" class="w-full py-3 rounded-full bg-navy-900 text-gold-300 font-semibold hover:bg-navy-800 transition">Send Prayer Request</button>
+          </form>
+        </div>
+
+        <!-- Newsletter + Contact Card -->
+        <div class="bg-navy-900 text-white rounded-3xl p-8 shadow-md flex flex-col justify-between">
+          <div>
+            <p class="text-xs uppercase tracking-[0.2em] text-gold-400 font-semibold mb-1">Stay Connected</p>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold mb-3">Weekly Scripture &amp; Updates</h2>
+            <p class="text-sm text-cream-200/90 leading-relaxed mb-6">
+              Receive uplifting devotionals, prayer meeting reminders, and new sermon links straight to your inbox.
+            </p>
+            <form id="newsletter-form" class="flex flex-col sm:flex-row gap-3 mb-8">
+              <input type="email" required placeholder="Enter your email address" class="flex-1 px-4 py-3 rounded-full text-slate-900 text-sm focus:ring-2 focus:ring-gold-400" />
+              <button type="submit" class="px-6 py-3 rounded-full bg-gold-500 text-navy-950 font-semibold text-sm hover:bg-gold-400 transition shrink-0">Subscribe</button>
+            </form>
+          </div>
+          <div class="pt-6 border-t border-gold-500/20 flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <p class="text-xs uppercase tracking-wider text-gold-400 font-semibold">Official YouTube Channel</p>
+              <a href="https://youtube.com/@athmiyanadipimpu-bq4bl?si=V9wfzCYT4oeH8Th9" target="_blank" rel="noopener noreferrer" class="text-white font-semibold hover:text-gold-300 transition">@athmiyanadipimpu-bq4bl &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================= -->
+  <!-- 10. FOOTER                                                -->
+  <!-- ========================================================= -->
+  <footer class="bg-navy-950 text-cream-200 border-t border-gold-500/30 pt-14 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-3 gap-10 pb-10 border-b border-navy-800">
+        <div class="flex items-start gap-4">
+          <div class="w-14 h-14 rounded-full bg-white p-0.5 ring-2 ring-gold-400 shrink-0 overflow-hidden">
+            <img
+              src="logo.png"
+              alt="Athmiya Nadipimpu Logo"
+              class="w-full h-full object-contain rounded-full"
+              onerror="this.src='https://placehold.co/96x96/0B1638/D4AF37?text=AN'"
+            />
+          </div>
+          <div>
+            <h3 class="font-serif text-xl font-bold text-white">Athmiya Nadipimpu</h3>
+            <p class="text-xs uppercase tracking-[0.2em] text-gold-400 mb-2">Communion with God</p>
+            <p class="text-sm text-cream-200/80">We preach Christ crucified, loving people and leading hearts into deeper fellowship with God.</p>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="font-semibold text-white mb-3 text-sm uppercase tracking-wider">Quick Links</h4>
+          <ul class="grid grid-cols-2 gap-2 text-sm">
+            <li><a href="#home" class="hover:text-gold-300 transition">Home</a></li>
+            <li><a href="#about" class="hover:text-gold-300 transition">About Us</a></li>
+            <li><a href="#visit" class="hover:text-gold-300 transition">Plan Your Visit</a></li>
+            <li><a href="#sermons" class="hover:text-gold-300 transition">Sermons</a></li>
+            <li><a href="#ministries" class="hover:text-gold-300 transition">Ministries</a></li>
+            <li><a href="#give" class="hover:text-gold-300 transition">Give</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-semibold text-white mb-3 text-sm uppercase tracking-wider">Watch Online</h4>
+          <p class="text-sm text-cream-200/80 mb-4">Subscribe for Telugu &amp; English messages, Bible studies, and worship.</p>
+          <a href="https://youtube.com/@athmiyanadipimpu-bq4bl?si=V9wfzCYT4oeH8Th9" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gold-500 text-navy-950 font-semibold text-sm hover:bg-gold-400 transition">
+            Visit YouTube Channel &rarr;
+          </a>
+        </div>
+      </div>
+      <p class="text-center text-xs text-cream-200/60 pt-6">
+        &copy; 2026 Athmiya Nadipimpu. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <!-- RSVP Modal -->
+  <div id="rsvp-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy-950/75 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="rsvp-title">
+    <div class="bg-white rounded-3xl max-w-md w-full p-7 shadow-2xl relative">
+      <button onclick="closeRsvpModal()" aria-label="Close modal" class="absolute top-4 right-4 text-slate-400 hover:text-slate-700 p-1">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+      <h3 id="rsvp-title" class="font-serif text-2xl font-bold text-navy-900 mb-1">Event RSVP</h3>
+      <p id="rsvp-event-name" class="text-sm text-gold-700 font-semibold mb-5"></p>
+      <form id="rsvp-form" class="space-y-4">
+        <input type="text" required placeholder="Your Full Name" class="w-full px-4 py-2.5 rounded-xl border border-cream-300 text-sm" />
+        <input type="email" required placeholder="Your Email Address" class="w-full px-4 py-2.5 rounded-xl border border-cream-300 text-sm" />
+        <button type="submit" class="w-full py-3 rounded-full bg-navy-900 text-gold-300 font-semibold text-sm hover:bg-navy-800 transition">Confirm RSVP</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    // Mobile Menu Toggle
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.toggle('hidden');
+      mobileBtn.setAttribute('aria-expanded', String(!isHidden));
+    });
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Toast Helper
+    function showToast(message) {
+      const container = document.getElementById('toast-container');
+      const toast = document.createElement('div');
+      toast.className = 'pointer-events-auto bg-navy-900 text-white border-l-4 border-gold-400 px-5 py-3.5 rounded-xl shadow-xl text-sm font-medium';
+      toast.textContent = message;
+      container.appendChild(toast);
+      setTimeout(() => toast.remove(), 4000);
+    }
+
+    // Rotating Daily Scripture (English & Telugu)
+    const verses = [
+      {
+        en: '"The Lord is my shepherd; I shall not want."',
+        te: '"యెహోవా నా కాపరి నాకు లేమి కలుగదు."',
+        ref: '— Psalm 23:1 (కీర్తనలు 23:1)'
+      },
+      {
+        en: '"Cast all your anxiety on him because he cares for you."',
+        te: '"ఆయన మిమ్మును గూర్చి చింతించుచున్నాడు గనుక మీ చింత యావత్తు ఆయనమీద వేయుడి."',
+        ref: '— 1 Peter 5:7 (1 పేతురు 5:7)'
+      },
+      {
+        en: '"Come to me, all you who are weary and burdened, and I will give you rest."',
+        te: '"ప్రయాసపడి భారము మోసికొనుచున్న సమస్త జనులారా, నా యొద్దకు రండి; నేను మీకు విశ్రాంతి కలుగజేతును."',
+        ref: '— Matthew 11:28 (మత్తయి 11:28)'
+      },
+      {
+        en: '"We preach Christ crucified."',
+        te: '"మేము సిలువవేయబడిన క్రీస్తునే ప్రకటించుచున్నాము."',
+        ref: '— 1 Corinthians 1:23 (1 కొరింథీయులకు 1:23)'
+      }
+    ];
+    let verseIdx = 0;
+    document.getElementById('next-verse-btn').addEventListener('click', () => {
+      verseIdx = (verseIdx + 1) % verses.length;
+      document.getElementById('verse-en').textContent = verses[verseIdx].en;
+      document.getElementById('verse-te').textContent = verses[verseIdx].te;
+      document.getElementById('verse-ref').textContent = verses[verseIdx].ref;
+    });
+
+    // Sermons Data + Search & Filtering
+    const YOUTUBE_URL = 'https://youtube.com/@athmiyanadipimpu-bq4bl?si=V9wfzCYT4oeH8Th9';
+    const sermons = [
+      { title: 'Walking in Communion with God', category: 'Sunday Messages', ref: '1 John 1:3', desc: 'Discover the joy of daily fellowship with the Father through Jesus Christ.' },
+      { title: 'We Preach Christ Crucified', category: 'Sunday Messages', ref: '1 Corinthians 1:23', desc: 'The unchanging power and grace of the cross for every soul today.' },
+      { title: 'Finding Rest in the Storm', category: 'Telugu Devotionals', ref: 'Matthew 11:28', desc: 'A comforting message of peace for weary hearts and anxious minds.' },
+      { title: 'Foundations of Prevailing Prayer', category: 'Prayer & Worship', ref: 'James 5:16', desc: 'Learning to pray with faith, humility, and persistence for our families.' },
+      { title: 'Grace Greater Than Our Weakness', category: 'Bible Study', ref: '2 Corinthians 12:9', desc: 'Exploring how God’s strength is made perfect when we trust Him completely.' },
+      { title: 'Evening Intercession & Praise', category: 'Prayer & Worship', ref: 'Psalm 141:2', desc: 'Lift up your voice in gratitude and intercede for the nations.' }
+    ];
+
+    let activeFilter = 'all';
+    function renderSermons() {
+      const query = document.getElementById('sermon-search').value.trim().toLowerCase();
+      const grid = document.getElementById('sermons-grid');
+      const filtered = sermons.filter(s => {
+        const matchCat = activeFilter === 'all' || s.category === activeFilter;
+        const matchQuery = !query || s.title.toLowerCase().includes(query) || s.desc.toLowerCase().includes(query) || s.ref.toLowerCase().includes(query);
+        return matchCat && matchQuery;
+      });
+      if (!filtered.length) {
+        grid.innerHTML = `<div class="col-span-full text-center py-10 text-slate-500">No sermons match your search. Try another filter.</div>`;
+        return;
+      }
+      grid.innerHTML = filtered.map(s => `
+        <article class="bg-white rounded-2xl border border-cream-300 shadow-sm hover:shadow-md transition overflow-hidden flex flex-col">
+          <div class="bg-navy-900 p-5 flex items-center justify-between border-b border-gold-500/30">
+            <span class="text-xs font-semibold text-gold-300 uppercase tracking-wider">${s.category}</span>
+            <span class="text-xs text-cream-200/80">${s.ref}</span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-serif text-xl font-bold text-navy-900 mb-2">${s.title}</h3>
+              <p class="text-sm text-slate-600 leading-relaxed mb-5">${s.desc}</p>
+            </div>
+            <a href="${YOUTUBE_URL}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full py-2.5 rounded-full bg-cream-100 border border-cream-300 text-navy-900 font-semibold text-sm hover:bg-navy-900 hover:text-gold-300 transition">
+              Watch on YouTube &rarr;
+            </a>
+          </div>
+        </article>
+      `).join('');
+    }
+    renderSermons();
+
+    document.querySelectorAll('.filter-pill').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-pill').forEach(b => {
+          b.className = 'filter-pill px-4 py-2 rounded-full text-sm font-medium bg-white border border-cream-300 text-slate-700 hover:border-gold-500 transition';
+        });
+        btn.className = 'filter-pill active px-4 py-2 rounded-full text-sm font-semibold bg-navy-900 text-gold-300 transition';
+        activeFilter = btn.dataset.filter;
+        renderSermons();
+      });
+    });
+    document.getElementById('sermon-search').addEventListener('input', renderSermons);
+
+    // FAQ Accordion
+    document.querySelectorAll('.accordion-trigger').forEach(trigger => {
+      trigger.addEventListener('click', () => {
+        trigger.closest('.accordion-item').classList.toggle('open');
+      });
+    });
+
+    // Giving Tabs
+    document.querySelectorAll('.give-tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.give-tab').forEach(t => {
+          t.className = 'give-tab flex-1 py-4 text-sm font-semibold text-slate-700 hover:bg-cream-200 transition';
+        });
+        tab.className = 'give-tab flex-1 py-4 text-sm font-semibold bg-navy-900 text-gold-300 transition';
+        document.querySelectorAll('.give-panel').forEach(p => p.classList.add('hidden'));
+        document.getElementById('give-' + tab.dataset.giveTab).classList.remove('hidden');
+      });
+    });
+
+    // Copy helper using document.execCommand for iframe compatibility
+    function copyText(text) {
+      const el = document.createElement('textarea');
+      el.value = text;
+      document.body.appendChild(el);
+      el.select();
+      try {
+        document.execCommand('copy');
+        showToast('Copied to clipboard: ' + text);
+      } catch (err) {
+        showToast('Copy failed. Please copy manually.');
+      }
+      document.body.removeChild(el);
+    }
+
+    // RSVP Modal
+    const rsvpModal = document.getElementById('rsvp-modal');
+    function openRsvpModal(eventName) {
+      document.getElementById('rsvp-event-name').textContent = eventName;
+      rsvpModal.classList.remove('hidden');
+      rsvpModal.classList.add('flex');
+    }
+    function closeRsvpModal() {
+      rsvpModal.classList.add('hidden');
+      rsvpModal.classList.remove('flex');
+    }
+    rsvpModal.addEventListener('click', e => {
+      if (e.target === rsvpModal) closeRsvpModal();
+    });
+
+    // Form Submissions
+    document.getElementById('visit-form').addEventListener('submit', e => {
+      e.preventDefault();
+      e.target.reset();
+      showToast('Thank you! We look forward to welcoming you.');
+    });
+    document.getElementById('prayer-form').addEventListener('submit', e => {
+      e.preventDefault();
+      e.target.reset();
+      showToast('Your prayer request has been received. We are praying for you.');
+    });
+    document.getElementById('newsletter-form').addEventListener('submit', e => {
+      e.preventDefault();
+      e.target.reset();
+      showToast('Subscribed! Thank you for staying connected.');
+    });
+    document.getElementById('rsvp-form').addEventListener('submit', e => {
+      e.preventDefault();
+      e.target.reset();
+      closeRsvpModal();
+      showToast('RSVP confirmed! We look forward to seeing you.');
+    });
+  </script>
+</body>
+</html>
